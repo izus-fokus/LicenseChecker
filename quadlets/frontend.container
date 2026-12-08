@@ -5,7 +5,7 @@ Wants=network-online.target
 
 [Container]
 # Set TAGFRONTED in an EnvironmentFile or substitute before deployment
-Image=cr.tik.uni-stuttgart.de/izus-darus/license-checker/frontend:${TAGFRONTED}
+Image=icr.tik.uni-stuttgart.de/codus-license-checker/frontend:${TAGFRONTED}
 ContainerName=frontend
 PublishPort=5173:80
 Network=resus
