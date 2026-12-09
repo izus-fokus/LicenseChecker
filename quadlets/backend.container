@@ -5,7 +5,7 @@ Wants=network-online.target
 
 [Container]
 # Set TAGBACKEND in an EnvironmentFile or substitute before deployment
-Image=cr.tik.uni-stuttgart.de/izus-darus/license-checker/backend:${TAGBACKEND}
+Image=icr.tik.uni-stuttgart.de/codus-license-checker/backend:${TAGBACKEND}
 ContainerName=backend
 PublishPort=8000:8000
 Network=resus
